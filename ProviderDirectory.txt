@@ -1,0 +1,19 @@
+Code
+Name
+Fee
+----------
+883948
+Aerobics Exercise
+30.00
+----------
+598470
+Dietitian Session
+20.00
+----------
+123456
+General Check-Up
+10.00
+----------
+440668
+Group Therapy
+100.00

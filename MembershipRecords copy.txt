@@ -1,0 +1,32 @@
+9 Digit Number
+Class (Active Member, Suspended Member, Provider, Manager, Operator)
+Name (25 characters)
+Address (25 characters)
+City (14 characters)
+State (2 letters)
+Zip Code (5 digits)
+-------------------------
+123456789
+Provider
+Joe Tester
+1234 Fake St.
+Chicago
+IL
+60007
+-------------------------
+111111111
+Active Member
+Joe Active
+1234 Fake Rd.
+Orlando
+FL
+35548
+-------------------------
+222222222
+Member Suspended
+Joe Suspended
+1234 Fake Blvd.
+New York City
+NY
+11985
+-------------------------

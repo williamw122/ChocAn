@@ -1,0 +1,5 @@
+Name             ||Code  ||Fee
+Dietitian Session||598470||20.00
+Aerobics Exercise||883948||30.00
+General Check-Up ||123456||10.00
+Group Therapy    ||440668||100.00
