@@ -1,7 +1,0 @@
-Summary Report for Providers to be Paid This Week
-
-Provider            Consultations       Fee                 
-
-Number of Providers Who Provided: 0
-Total Number of Consultations: 0
-Total Fee: 0.0
